@@ -2,7 +2,7 @@
 
 [![C++17 CI](https://github.com/VPariz/stm32-projeto-final-prog-aplicada/actions/workflows/ci.yml/badge.svg)](https://github.com/VPariz/stm32-projeto-final-prog-aplicada/actions/workflows/ci.yml)
 [![Hardware](https://img.shields.io/badge/Kit-STM32MP157D--DK1-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)](https://www.st.com/en/evaluation-tools/stm32mp157d-dk1.html)
-[![Kernel](https://img.shields.io/badge/Kernel-Linux_IIO-E95420?style=flat-square&logo=linux&logoColor=white)](https://www.kernel.org/doc/html/latest/driver-api/iio/index.html)
+[![Linux IIO](https://img.shields.io/badge/Linux_IIO-sysfs_User--Space-E95420?style=flat-square&logo=linux&logoColor=white)](https://www.kernel.org/doc/html/latest/driver-api/iio/index.html)
 [![Language](https://img.shields.io/badge/C%2B%2B-17_POO-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)](https://isocpp.org/)
 [![License](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)](LICENSE)
 
@@ -308,15 +308,11 @@ pip install -r requirements.txt
 
 # Iniciar o dashboard gráfico (escuta na porta UDP 5000):
 python gui/gui_dashboard.py
-
-# Ou iniciar a demonstração completa no Windows (simulador + C++17 + GUI):
-apresentacao\iniciar_demo_ao_vivo.bat
 ```
 
 ### Materiais da Apresentação
 * [`apresentacao/apresentacao_interativa.html`](apresentacao/apresentacao_interativa.html) — Slides interativos Widescreen (HTML/CSS/JS).
 * [`apresentacao/apresentacao_slides.pdf`](apresentacao/apresentacao_slides.pdf) — Versão em PDF (LaTeX Beamer 16:9).
-* [`apresentacao/ROTEIRO_APRESENTACAO_5_10_MIN.md`](apresentacao/ROTEIRO_APRESENTACAO_5_10_MIN.md) — Roteiro cronometrado de apresentação.
 
 ---
 
@@ -362,9 +358,7 @@ make doc
 ├── apresentacao/
 │   ├── apresentacao_interativa.html       # Apresentação Widescreen interativa
 │   ├── apresentacao_slides.pdf            # Slides em PDF (LaTeX Beamer 16:9)
-│   ├── apresentacao_slides.tex            # Código-fonte LaTeX dos slides
-│   ├── iniciar_demo_ao_vivo.bat           # Launcher automático da demonstração ao vivo
-│   └── ROTEIRO_APRESENTACAO_5_10_MIN.md   # Roteiro cronometrado de apresentação
+│   └── apresentacao_slides.tex            # Código-fonte LaTeX dos slides
 ├── entregas/                              # Pastas dedicadas para cada entrega (Entrega 0 a Entrega 4)
 │   ├── entrega0_conexao_fisica/
 │   ├── entrega1_classe_sensor_doxygen/

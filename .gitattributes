@@ -1,2 +1,4 @@
 docs/** linguist-documentation=true
 entregas/** linguist-documentation=true
+apresentacao/** linguist-documentation=true
+*.bat linguist-generated=true
