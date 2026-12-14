@@ -1,5 +1,5 @@
 // Joao Victor Pariz
-// Projeto Final - Sensor HW-201
+// Projeto Final - Sensor HW-201 (STM32MP157D-DK1 / Linux IIO sysfs + UDP)
 // SE/3 - Eletronica - Programacao Aplicada
 
 #include <iostream>
